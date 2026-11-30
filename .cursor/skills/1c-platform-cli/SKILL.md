@@ -9,6 +9,8 @@ General rules for working with the 1C:Enterprise platform from the shell. Projec
 
 ## 1. Locate the platform
 
+- Distribution archive (download link provided by the user): https://drive.google.com/uc?export=download&id=1WsPr37LGC68MeaO8ZTSE-8anEJyx7kQz
+- Use the link only if the platform is not installed. Check the version of the archive against the version the project requires.
 - Default install root: `/opt/1cv8/x86_64/<version>/`. List what is installed:
 
 ```bash
