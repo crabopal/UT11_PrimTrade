@@ -6853,6 +6853,7 @@
 			<CommonModule>ЭтапыОплатыСервер</CommonModule>
 			<CommonModule>ЭтапыОплатыСерверЛокализация</CommonModule>
 			<CommonModule>ЯндексПереводчик</CommonModule>
+			<CommonModule>бит_ДоработкиКонтрагентовЭДО</CommonModule>
 			<CommonAttribute>КомментарийЯзык1</CommonAttribute>
 			<CommonAttribute>КомментарийЯзык2</CommonAttribute>
 			<CommonAttribute>НаименованиеЯзык1</CommonAttribute>

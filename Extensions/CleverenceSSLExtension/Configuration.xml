@@ -233,13 +233,10 @@
 			</ConfigurationInformationAddress>
 		</Properties>
 		<ChildObjects>
-			<StyleItem>ЦветФонаПредупреждения</StyleItem>
-			<CommonPicture>Папка</CommonPicture>
 			<CommonModule>ПодключаемыеКоманды</CommonModule>
 			<CommonModule>ВерсионированиеОбъектов</CommonModule>
 			<CommonModule>ПодключаемыеКомандыКлиент</CommonModule>
 			<Catalog>Пользователи</Catalog>
-			<DataProcessor>ОбновлениеПрограммы</DataProcessor>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

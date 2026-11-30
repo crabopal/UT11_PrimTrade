@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="CommonModule.ОбменСКонтрагентамиУТ" id="4c73cb91-9f38-4968-ac2a-0fe02d60d626" configVersion="d271a2e566ccbe3c06d816f958a14616955ea299"/>
+		<Metadata name="CommonModule.ОбменСКонтрагентамиУТ.Module" id="4c73cb91-9f38-4968-ac2a-0fe02d60d626.0" configVersion="cc1abdfe5bb5c9943bd50ef8164d81b9ca32cfcf"/>
+		<Metadata name="Configuration.битДоработки" id="04bf202e-04b8-49ca-89b3-340053823e55" configVersion="6a5c40a9ab6e080fccc5483727bee42aaf2074cb"/>
+		<Metadata name="Language.Русский" id="08511f40-38c2-4fb6-837b-dcf7c6d5f949" configVersion="61f96e0c9333b1474c23ea2cb26cdb808123c043"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
