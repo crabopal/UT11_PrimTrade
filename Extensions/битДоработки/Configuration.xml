@@ -62,7 +62,6 @@
 		</Properties>
 		<ChildObjects>
 			<CommonModule>ОбменСКонтрагентамиУТ</CommonModule>
-			<CommonModule>ЭлектронноеВзаимодействиеУТ</CommonModule>
 			<Language>Русский</Language>
 		</ChildObjects>
 	</Configuration>
